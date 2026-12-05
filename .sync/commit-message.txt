@@ -1,17 +1,8 @@
-Brandenburg Stand 2026-12-04: 10 geändert, 0 neu, 3 entfernt
+Brandenburg Stand 2026-12-05: 2 geändert, 0 neu, 0 entfernt
 
-- LernMV: zuletzt geändert durch Artikel 20 des Gesetzes vom 30. November 2026 (GVBl.I/26, [Nr. 33], S.13)
-- BbgVLTG: zuletzt geändert durch Artikel 3 des Gesetzes vom 26. November 2026 (GVBl.I/26, [Nr. 30], S.3)
-- DSV: zuletzt geändert durch Artikel 21 des Gesetzes vom 30. November 2026 (GVBl.I/26, [Nr. 33], S.13)
-- AbgG: zuletzt geändert durch Artikel 1 und 2 des Gesetzes vom 26. November 2026 (GVBl.I/26, [Nr. 30])
-- BbgBesG: zuletzt geändert durch Artikel 2 des Gesetzes vom 26. November 2026 (GVBl.I/26, [Nr. 32], S.2)
-- BbgÖbVIG: zuletzt geändert durch Artikel 4 des Gesetzes vom 26. November 2026 (GVBl.I/26, [Nr. 32], S.3)
-- BbgDSG: zuletzt geändert durch Artikel 5 des Gesetzes vom 26. November 2026 (GVBl.I/26, [Nr. 30], S.6)
-- FraktG: zuletzt geändert durch Artikel 4 des Gesetzes vom 26. November 2026 (GVBl.I/26, [Nr. 30], S.4)
-- StiftGBbg: Ursprüngliche Fassung vom 30. Juni 2022 (GVBl.I/22, [Nr. 18])
-- HPV: Ursprüngliche Fassung vom 2. Februar 2023 (GVBl.II/23, [Nr. 9])
-- entfernt: bb-211654
-- entfernt: bb-211782
-- entfernt: bb-247643
+- EntGBbg: zuletzt geändert durch Artikel 6 des Gesetzes vom 27. November 2026 (GVBl.I/26, [Nr. 33], S.5)
+- BbgVermG: zuletzt geändert durch Artikel 3 des Gesetzes vom 26. November 2026 (GVBl.I/26, [Nr. 32], S.2)
 
-Nicht abrufbar (14): bb-212311, bb-212313, bb-212314, bb-212319, bb-212693, bb-212712, bb-212735, bb-212775, bb-212779, bb-212805, bb-212806, bb-212877, bb-212957, bb-262936
+Nicht abrufbar (4): bb-212311, bb-212313, bb-212314, bb-212319
+
+Abgleich läuft noch: 971 von 1783
