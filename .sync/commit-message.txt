@@ -1,6 +1,6 @@
-Brandenburg Stand 2026-12-13: 0 geändert, 0 neu, 0 entfernt
+Brandenburg Stand 2026-12-14: 2 geändert, 0 neu, 0 entfernt
 
+- SER-SchwbR-ZV: zuletzt geändert durch Verordnung vom 8. Dezember 2026 (GVBl.II/26, [Nr. 55])
+- BbgTierskBV: zuletzt geändert durch Verordnung vom 3. Dezember 2025 (GVBl.II/25, [Nr. 93])
 
-Nicht abrufbar (4): bb-212311, bb-212313, bb-212314, bb-212319
-
-Abgleich läuft noch: 972 von 1782
+Nicht abrufbar (14): bb-212311, bb-212313, bb-212314, bb-212319, bb-212693, bb-212712, bb-212735, bb-212775, bb-212779, bb-212805, bb-212806, bb-212877, bb-212957, bb-262936
