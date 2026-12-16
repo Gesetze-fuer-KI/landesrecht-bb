@@ -1,7 +1,9 @@
-Brandenburg Stand 2026-12-15: 1 geändert, 0 neu, 0 entfernt
+Brandenburg Stand 2026-12-16: 2 geändert, 3 neu, 0 entfernt
 
-- BbgBauGebO: zuletzt geändert durch Verordnung vom 25. November 2025 (GVBl.II/25, [Nr. 90])
+- StGÜZV: zuletzt geändert durch Verordnung vom 8. Dezember 2026 (GVBl.II/26, [Nr. 56])
+- BbgTierskBV: zuletzt geändert durch Verordnung vom 14. Dezember 2026 (GVBl.II/26, [Nr. 58])
+- neu: LGBErG (Gesetz zur Errichtung der Landesoberbehörde Landesvermessung und Geobasisinformation Brandenburg)
+- neu: EAÜ-StV (Gesetz zu dem Staatsvertrag über die Durchführung der elektronischen Aufenthaltsüberwachung durch die Gemeinsame elektronische Überwachungsstelle der Länder)
+- neu: PolEBV (Verordnung zum äußeren Erscheinungsbild der Beamtinnen und Beamten des Polizeivollzugsdienstes des Landes Brandenburg)
 
-Nicht abrufbar (4): bb-212311, bb-212313, bb-212314, bb-212319
-
-Abgleich läuft noch: 973 von 1784
+Nicht abrufbar (14): bb-212311, bb-212313, bb-212314, bb-212319, bb-212693, bb-212712, bb-212735, bb-212775, bb-212779, bb-212805, bb-212806, bb-212877, bb-212957, bb-262936
